@@ -1,0 +1,12 @@
+{
+  "name": "madia",
+  "version": "1.0.0",
+  "description": "Find project decisions, capture notes and contribute to conversations in your Madia workspace.",
+  "mcpServers": {
+    "madia": {
+      "type": "http",
+      "url": "https://api.usemadia.app/mcp",
+      "trust": false
+    }
+  }
+}
